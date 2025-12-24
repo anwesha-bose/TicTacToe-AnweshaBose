@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tic Tac Toe – Anwesha</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    
+    <div class="start-screen" id="startScreen">
+        <h1 class="fun-title">
+    <span>T</span><span>I</span><span>C</span>
+    <br>
+    <span>T</span><span>A</span><span>C</span>
+    <br>
+    <span>T</span><span>O</span><span>E</span>
+</h1>
+
+        <button class="play-btn" id="playBtn">▶</button>
+    </div>
+
+    
+    <div class="mode-screen hide" id="modeScreen">
+        <button class="back-btn" id="backToStart">←</button>
+
+        <h2>Select Mode</h2>
+
+        <button class="mode-btn" id="friendBtn">VS Friend</button>
+        <button class="mode-btn" id="computerBtn">VS Computer</button>
+    </div>
+
+    
+    <div class="game-screen hide" id="gameScreen">
+        <button class="back-btn" id="backToMode">←</button>
+
+        <div class="msg-container hide">
+            <p id="msg"></p>
+        </div>
+        <div class="scoreboard">
+    <span id="player1Score">Player 1: 0</span>
+    <span id="player2Score">Player 2: 0</span>
+</div>
+
+<p class="turn-indicator" id="turnIndicator"></p>
+
+
+        <div class="container">
+            <div class="game">
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+                <button class="box"></button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="newgame-btn">New Game</button>
+            <button class="reset-btn">Reset</button>
+        </div>
+
+        <p class="credit">by Anwesha</p>
+    </div>
+<footer class="footer">
+    © 2025 Anwesha Bose. All rights reserved.
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
